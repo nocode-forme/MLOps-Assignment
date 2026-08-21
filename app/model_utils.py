@@ -10,8 +10,8 @@ import os
 import joblib
 import pandas as pd
 import numpy as np
-
-MODEL_PKL_PATH = "heart_disease_pipeline.pkl"
+from pycaret.regression import load_model
+from pathlib import Path
 
 # Feature Column Definitions
 FEATURE_COLUMNS = [
@@ -195,13 +195,22 @@ def generate_synthetic_eda_dataframe(num_rows=1000):
     })
 
 
+CURRENT_DIR = Path(__file__).resolve().parent
+
 def get_model():
-    """Strictly loads and returns the saved PyCaret model pipeline from heart_disease_pipeline.pkl."""
-    if not os.path.exists(MODEL_PKL_PATH):
-        raise FileNotFoundError(f"Model file {MODEL_PKL_PATH} not found in repository root.")
+    # 2. Temporarily change Python's working directory to this folder
+    original_cwd = os.getcwd()
+    os.chdir(CURRENT_DIR)
     
-    model = joblib.load(MODEL_PKL_PATH)
-    return model
+    try:
+        # 3. Load model using just its filename (no paths), because CWD is now correct
+        pipeline = load_model("heart_disease_pipeline") # match your model name here
+        
+    finally:
+        # 4. Restore original working directory
+        os.chdir(original_cwd)
+        
+    return pipeline
 
 
 def predict(df: pd.DataFrame) -> pd.DataFrame:
