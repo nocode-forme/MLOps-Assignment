@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/1e4e2c8ec09b484187f800aae0bc0c17/artifacts
+end_time: 1787327020680
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: 1e4e2c8ec09b484187f800aae0bc0c17
+run_name: Lasso Regression
+run_uuid: 1e4e2c8ec09b484187f800aae0bc0c17
+start_time: 1787327020641
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

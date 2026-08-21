@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/f4e9446c34f248d58e9ba48ec6bd1ed1/artifacts
+end_time: 1787327021325
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: f4e9446c34f248d58e9ba48ec6bd1ed1
+run_name: Least Angle Regression
+run_uuid: f4e9446c34f248d58e9ba48ec6bd1ed1
+start_time: 1787327021282
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

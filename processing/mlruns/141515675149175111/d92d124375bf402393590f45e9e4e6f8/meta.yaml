@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/d92d124375bf402393590f45e9e4e6f8/artifacts
+end_time: 1787327021100
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: d92d124375bf402393590f45e9e4e6f8
+run_name: Bayesian Ridge
+run_uuid: d92d124375bf402393590f45e9e4e6f8
+start_time: 1787327021057
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

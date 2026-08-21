@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/7c36b9307d524d7ca6cd559e37f8b046/artifacts
+end_time: 1787327535153
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: 7c36b9307d524d7ca6cd559e37f8b046
+run_name: K Neighbors Classifier
+run_uuid: 7c36b9307d524d7ca6cd559e37f8b046
+start_time: 1787327535091
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

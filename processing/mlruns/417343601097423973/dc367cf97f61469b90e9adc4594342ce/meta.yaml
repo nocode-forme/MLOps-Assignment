@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/dc367cf97f61469b90e9adc4594342ce/artifacts
+end_time: 1787327534511
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: dc367cf97f61469b90e9adc4594342ce
+run_name: Naive Bayes
+run_uuid: dc367cf97f61469b90e9adc4594342ce
+start_time: 1787327534456
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

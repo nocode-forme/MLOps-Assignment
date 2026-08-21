@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/e202bad5f6224b82ac120bf029e35671/artifacts
+end_time: 1787327022634
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: e202bad5f6224b82ac120bf029e35671
+run_name: Elastic Net
+run_uuid: e202bad5f6224b82ac120bf029e35671
+start_time: 1787327022413
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

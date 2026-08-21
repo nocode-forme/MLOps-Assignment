@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/728104afe21142f69f23ca949148c29b/artifacts
+end_time: 1787327021985
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: 728104afe21142f69f23ca949148c29b
+run_name: Passive Aggressive Regressor
+run_uuid: 728104afe21142f69f23ca949148c29b
+start_time: 1787327021934
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

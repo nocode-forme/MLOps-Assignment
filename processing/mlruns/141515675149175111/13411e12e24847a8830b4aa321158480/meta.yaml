@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/13411e12e24847a8830b4aa321158480/artifacts
+end_time: 1787327019635
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: 13411e12e24847a8830b4aa321158480
+run_name: Random Forest Regressor
+run_uuid: 13411e12e24847a8830b4aa321158480
+start_time: 1787327019594
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/0b3f9d9f54b848d4b1c27d119f0f6c6d/artifacts
+end_time: 1787327534725
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: 0b3f9d9f54b848d4b1c27d119f0f6c6d
+run_name: Logistic Regression
+run_uuid: 0b3f9d9f54b848d4b1c27d119f0f6c6d
+start_time: 1787327534665
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

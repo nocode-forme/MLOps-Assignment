@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/e669e3b1d79e40e88b0a72fbedb662bd/artifacts
+end_time: 1787327533718
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: e669e3b1d79e40e88b0a72fbedb662bd
+run_name: Ada Boost Classifier
+run_uuid: e669e3b1d79e40e88b0a72fbedb662bd
+start_time: 1787327533649
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

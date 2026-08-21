@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/9af85d74023e4f2ab507c6090c344df4/artifacts
+end_time: 1787327021548
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: 9af85d74023e4f2ab507c6090c344df4
+run_name: Linear Regression
+run_uuid: 9af85d74023e4f2ab507c6090c344df4
+start_time: 1787327021506
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

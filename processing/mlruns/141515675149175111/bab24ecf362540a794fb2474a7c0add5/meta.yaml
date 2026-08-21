@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/bab24ecf362540a794fb2474a7c0add5/artifacts
+end_time: 1787327021756
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: bab24ecf362540a794fb2474a7c0add5
+run_name: Huber Regressor
+run_uuid: bab24ecf362540a794fb2474a7c0add5
+start_time: 1787327021716
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/404f368b7c62433e9308dafe9dedded0/artifacts
+end_time: 1787327535605
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: 404f368b7c62433e9308dafe9dedded0
+run_name: Ridge Classifier
+run_uuid: 404f368b7c62433e9308dafe9dedded0
+start_time: 1787327535528
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

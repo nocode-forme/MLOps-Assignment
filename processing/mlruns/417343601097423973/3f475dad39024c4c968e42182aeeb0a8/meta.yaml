@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/3f475dad39024c4c968e42182aeeb0a8/artifacts
+end_time: 1787327534935
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: 3f475dad39024c4c968e42182aeeb0a8
+run_name: Linear Discriminant Analysis
+run_uuid: 3f475dad39024c4c968e42182aeeb0a8
+start_time: 1787327534878
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

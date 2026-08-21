@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/edbcd8afbdac45d4a556783085fbee14/artifacts
+end_time: 1787327018041
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: edbcd8afbdac45d4a556783085fbee14
+run_name: CatBoost Regressor
+run_uuid: edbcd8afbdac45d4a556783085fbee14
+start_time: 1787327017723
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

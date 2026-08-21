@@ -1,0 +1,8 @@
+name: ai_salary_prediction_mlops-env
+channels:
+- conda-forge
+dependencies:
+- pip<=26.1.2
+- pip:
+  - mlflow==2.17.2
+  - pycaret==3.3.2

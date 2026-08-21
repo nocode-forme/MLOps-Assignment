@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/b3fd77484a0d4d6083913806a39f24b4/artifacts
+end_time: 1787327020884
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: b3fd77484a0d4d6083913806a39f24b4
+run_name: Ridge Regression
+run_uuid: b3fd77484a0d4d6083913806a39f24b4
+start_time: 1787327020844
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

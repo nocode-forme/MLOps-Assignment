@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/ded3d80cdc81464b91da9135dc87306c/artifacts
+end_time: 1787327019439
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: ded3d80cdc81464b91da9135dc87306c
+run_name: Light Gradient Boosting Machine
+run_uuid: ded3d80cdc81464b91da9135dc87306c
+start_time: 1787327019123
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/6a2e3347fb6c4b76abba41cde626d594/artifacts
+end_time: 1787327020472
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: 6a2e3347fb6c4b76abba41cde626d594
+run_name: Lasso Least Angle Regression
+run_uuid: 6a2e3347fb6c4b76abba41cde626d594
+start_time: 1787327020432
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

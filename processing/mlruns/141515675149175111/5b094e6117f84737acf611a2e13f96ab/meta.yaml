@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/5b094e6117f84737acf611a2e13f96ab/artifacts
+end_time: 1787327023284
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: 5b094e6117f84737acf611a2e13f96ab
+run_name: Orthogonal Matching Pursuit
+run_uuid: 5b094e6117f84737acf611a2e13f96ab
+start_time: 1787327023169
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

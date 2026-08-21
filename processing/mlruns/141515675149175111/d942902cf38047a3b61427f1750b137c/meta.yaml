@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/d942902cf38047a3b61427f1750b137c/artifacts
+end_time: 1787326760698
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: d942902cf38047a3b61427f1750b137c
+run_name: Gradient Boosting Regressor
+run_uuid: d942902cf38047a3b61427f1750b137c
+start_time: 1787326759455
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/290677d290654f279eedce40015adf0a/artifacts
+end_time: null
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: 290677d290654f279eedce40015adf0a
+run_name: Session Initialized 7636
+run_uuid: 290677d290654f279eedce40015adf0a
+start_time: 1787327050768
+status: 1
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

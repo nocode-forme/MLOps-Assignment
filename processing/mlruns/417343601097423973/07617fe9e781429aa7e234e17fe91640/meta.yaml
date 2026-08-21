@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/07617fe9e781429aa7e234e17fe91640/artifacts
+end_time: 1787327533346
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: 07617fe9e781429aa7e234e17fe91640
+run_name: Gradient Boosting Classifier
+run_uuid: 07617fe9e781429aa7e234e17fe91640
+start_time: 1787327533256
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

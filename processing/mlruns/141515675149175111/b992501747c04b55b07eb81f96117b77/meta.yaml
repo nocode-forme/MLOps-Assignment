@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/141515675149175111/b992501747c04b55b07eb81f96117b77/artifacts
+end_time: 1787327022222
+experiment_id: '141515675149175111'
+lifecycle_stage: active
+run_id: b992501747c04b55b07eb81f96117b77
+run_name: AdaBoost Regressor
+run_uuid: b992501747c04b55b07eb81f96117b77
+start_time: 1787327022179
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''

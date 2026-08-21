@@ -1,0 +1,15 @@
+artifact_uri: file:///Users/isaacleejingzhi/school/y3/s1/ml%20ops/assignment/mlops/processing/mlruns/417343601097423973/8d7b70f3d6cf4df2af88537318d4a084/artifacts
+end_time: 1787327534275
+experiment_id: '417343601097423973'
+lifecycle_stage: active
+run_id: 8d7b70f3d6cf4df2af88537318d4a084
+run_name: Quadratic Discriminant Analysis
+run_uuid: 8d7b70f3d6cf4df2af88537318d4a084
+start_time: 1787327534135
+status: 3
+user_id: isaacleejingzhi
+tags: []
+source_type: 4
+source_name: ''
+entry_point_name: ''
+source_version: ''
