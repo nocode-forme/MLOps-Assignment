@@ -6,7 +6,6 @@ and batch processing utilities for CardioScreen.
 Runs completely independent of sample_data.py and model_pipeline.py.
 """
 
-import os
 import joblib
 import pandas as pd
 import numpy as np
@@ -198,19 +197,8 @@ def generate_synthetic_eda_dataframe(num_rows=1000):
 CURRENT_DIR = Path(__file__).resolve().parent
 
 def get_model():
-    # 2. Temporarily change Python's working directory to this folder
-    original_cwd = os.getcwd()
-    os.chdir(CURRENT_DIR)
-    
-    try:
-        # 3. Load model using just its filename (no paths), because CWD is now correct
-        pipeline = load_model("heart_disease_pipeline") # match your model name here
-        
-    finally:
-        # 4. Restore original working directory
-        os.chdir(original_cwd)
-        
-    return pipeline
+    model_path = CURRENT_DIR / "heart_disease_pipeline"
+    return load_model(str(model_path))
 
 
 def predict(df: pd.DataFrame) -> pd.DataFrame:

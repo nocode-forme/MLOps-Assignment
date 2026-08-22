@@ -35,7 +35,6 @@ or expose them as extra optional inputs later.
 
 import streamlit as st
 import pandas as pd
-import os
 from pathlib import Path
 from pycaret.classification import load_model
 
@@ -59,19 +58,8 @@ def render():
     
     @st.cache_resource
     def load_pipeline():
-        # 2. Temporarily change Python's working directory to this folder
-        original_cwd = os.getcwd()
-        os.chdir(CURRENT_DIR)
-        
-        try:
-        # 3. Load model using just its filename (no paths), because CWD is now correct
-            pipeline = load_model(MODEL_NAME) # match your model name here
-            
-        finally:
-            # 4. Restore original working directory
-            os.chdir(original_cwd)
-            
-        return pipeline
+        model_path = CURRENT_DIR / MODEL_NAME
+        return load_model(str(model_path))
     
     
     # ---------------------------------------------------------------------

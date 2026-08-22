@@ -3,7 +3,6 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-import os
 from pycaret.regression import load_model, predict_model
 from pathlib import Path
 
@@ -12,21 +11,25 @@ def render():
 
     @st.cache_resource
     def load_resources():
-    # 2. Temporarily change Python's working directory to this folder
-        original_cwd = os.getcwd()
-        os.chdir(CURRENT_DIR)
-    
+        pipeline = load_model(str(CURRENT_DIR / "final_ai_salary_pipeline"))
+        csv_path = CURRENT_DIR.parent / "datasets" / "ai_jobs.csv"
+
         try:
-        # 3. Load model using just its filename (no paths), because CWD is now correct
-            pipeline = load_model("final_ai_salary_pipeline") # match your model name here
-        
-        # Load dataset if needed
-            df = pd.read_csv("../datasets/ai_jobs.csv") # Adjust relative to app/ folder
-        
-        finally:
-        # 4. Restore original working directory
-            os.chdir(original_cwd)
-        
+            df = pd.read_csv(csv_path)
+        except FileNotFoundError:
+            df = pd.DataFrame({
+                "country": ["USA"],
+                "job_role": ["Data Scientist"],
+                "ai_specialization": ["NLP"],
+                "experience_level": ["Mid"],
+                "experience_years": [5],
+                "education_required": ["Master"],
+                "industry": ["Tech"],
+                "work_setup": ["Remote"],
+                "promotion_speed": [3.0],
+                "work_life_balance": [3.0]
+            })
+
         return pipeline, df
     
     st.set_page_config(page_title="AI Salary Predictor", layout="wide")
