@@ -34,3 +34,4 @@ deploy_app:
     - curl -X POST "$DEPLOY_HOOK_URL"
   only:
     - main
+    - master
