@@ -11,7 +11,7 @@ import iz_app as salary_predictor_app
 st.set_page_config(
     page_title="MLOps Suite • Multi-Tool Platform",
     page_icon="🖥️",
-    layout="wide",
+    layout="centered",
     initial_sidebar_state="expanded",
 )
 

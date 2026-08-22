@@ -41,15 +41,6 @@ from pycaret.classification import load_model
 def render():
 
     # ---------------------------------------------------------------------
-    # Page config
-    # ---------------------------------------------------------------------
-    st.set_page_config(
-        page_title="Mental Health Risk Predictor",
-        page_icon="🧠",
-        layout="centered",
-    )
-    
-    # ---------------------------------------------------------------------
     # Model loading
     # ---------------------------------------------------------------------
     MODEL_NAME = "catboost_mental_health_pipeline"  # .pkl produced by save_model()
@@ -245,6 +236,18 @@ def render():
                     "This result suggests a higher level of risk. Please consider "
                     "reaching out to a mental health professional or a trusted "
                     "support service."
+                )
+            elif risk_text == "Moderate":
+                st.info(
+                    "This result suggests some areas may need attention. Consider "
+                    "checking in with yourself, using supportive coping strategies, "
+                    "and speaking with a mental health professional if these concerns persist."
+                )
+            elif risk_text == "Low":
+                st.success(
+                    "This result suggests a lower level of reported risk. Continue "
+                    "looking after your wellbeing and reach out for support if your "
+                    "feelings or circumstances change."
                 )
     
         except FileNotFoundError:
