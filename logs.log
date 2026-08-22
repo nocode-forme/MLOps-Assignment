@@ -710,3 +710,127 @@ pickle: {'deps_info': {'pip': '26.1.2', 'setuptools': '83.0.0', 'pycaret': '3.3.
 2026-08-22 16:59:31,613:INFO:Preloading libraries
 2026-08-22 16:59:31,613:INFO:Set up data.
 2026-08-22 16:59:31,617:INFO:Set up index.
+2026-08-22 17:08:09,548:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 17:08:09,548:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 17:08:09,548:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 17:08:09,548:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 17:08:09,767:INFO:Initializing load_model()
+2026-08-22 17:08:09,767:INFO:load_model(model_name=/Users/isaacleejingzhi/school/y3/s1/ml ops/assignment/mlops/app/heart_disease_pipeline, platform=None, authentication=None, verbose=True)
+2026-08-22 17:08:09,805:WARNING:/Users/isaacleejingzhi/Library/Caches/pypoetry/virtualenvs/mlops-MxzosILg-py3.10/lib/python3.10/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-08-22 17:08:09,856:WARNING:/Users/isaacleejingzhi/Library/Caches/pypoetry/virtualenvs/mlops-MxzosILg-py3.10/lib/python3.10/site-packages/pycaret/internal/pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '26.2.1', 'setuptools': '84.0.0', 'pycaret': '3.3.2', 'IPython': '8.39.0', 'ipywidgets': '8.1.9', 'tqdm': '4.70.0', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.6', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '3.4.0', 'imblearn': '0.14.2', 'category_encoders': '2.7.0', 'lightgbm': '4.7.0', 'numba': '0.67.0', 'requests': '2.34.2', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '6.9.0', 'plotly-resampler': 'Not installed', 'kaleido': '1.3.0', 'schemdraw': '0.15', 'statsmodels': '0.14.6', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '7.2.2', 'markupsafe': '3.0.3', 'pickle5': 'Not installed', 'cloudpickle': '3.1.2', 'deprecation': '2.1.0', 'xxhash': '4.0.1', 'wurlitzer': '3.1.1'}, 'python': {'version': '3.10.5', 'machine': 'arm64'}}
+pickle: {'deps_info': {'pip': '26.1.2', 'setuptools': '82.0.1', 'pycaret': '3.3.2', 'IPython': '8.39.0', 'ipywidgets': '8.1.8', 'tqdm': '4.68.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.6', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '3.4.0', 'imblearn': '0.14.2', 'category_encoders': '2.7.0', 'lightgbm': '4.6.0', 'numba': '0.62.1', 'requests': '2.34.2', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '6.8.0', 'plotly-resampler': 'Not installed', 'kaleido': '1.3.0', 'schemdraw': '0.15', 'statsmodels': '0.14.6', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '7.2.2', 'markupsafe': '3.0.3', 'pickle5': 'Not installed', 'cloudpickle': '3.1.2', 'deprecation': '2.1.0', 'xxhash': '3.8.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.20', 'machine': 'AMD64'}}
+  warnings.warn(
+
+2026-08-22 17:08:12,729:INFO:Initializing load_model()
+2026-08-22 17:08:12,729:INFO:load_model(model_name=/Users/isaacleejingzhi/school/y3/s1/ml ops/assignment/mlops/app/catboost_mental_health_pipeline, platform=None, authentication=None, verbose=True)
+2026-08-22 17:08:12,819:WARNING:/Users/isaacleejingzhi/Library/Caches/pypoetry/virtualenvs/mlops-MxzosILg-py3.10/lib/python3.10/site-packages/pycaret/internal/pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '26.2.1', 'setuptools': '84.0.0', 'pycaret': '3.3.2', 'IPython': '8.39.0', 'ipywidgets': '8.1.9', 'tqdm': '4.70.0', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.6', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '3.4.0', 'imblearn': '0.14.2', 'category_encoders': '2.7.0', 'lightgbm': '4.7.0', 'numba': '0.67.0', 'requests': '2.34.2', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '6.9.0', 'plotly-resampler': 'Not installed', 'kaleido': '1.3.0', 'schemdraw': '0.15', 'statsmodels': '0.14.6', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '7.2.2', 'markupsafe': '3.0.3', 'pickle5': 'Not installed', 'cloudpickle': '3.1.2', 'deprecation': '2.1.0', 'xxhash': '4.0.1', 'wurlitzer': '3.1.1'}, 'python': {'version': '3.10.5', 'machine': 'arm64'}}
+pickle: {'deps_info': {'pip': '26.1.2', 'setuptools': '83.0.0', 'pycaret': '3.3.2', 'IPython': '8.39.0', 'ipywidgets': '8.1.8', 'tqdm': '4.68.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.6', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '3.4.0', 'imblearn': '0.14.2', 'category_encoders': '2.7.0', 'lightgbm': '4.6.0', 'numba': '0.62.1', 'requests': '2.34.2', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '6.9.0', 'plotly-resampler': 'Not installed', 'kaleido': '1.3.0', 'schemdraw': '0.15', 'statsmodels': '0.14.6', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '7.2.2', 'markupsafe': '3.0.3', 'pickle5': 'Not installed', 'cloudpickle': '3.1.2', 'deprecation': '2.1.0', 'xxhash': '3.8.1', 'wurlitzer': '3.1.1'}, 'python': {'version': '3.10.20', 'machine': 'arm64'}}
+  warnings.warn(
+
+2026-08-22 17:08:12,833:INFO:Initializing predict_model()
+2026-08-22 17:08:12,833:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x1054d7b20>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['age', 'sleep_hours',
+                                             'physical_activity_hours_per_week',
+                                             'screen_time_hours_per_day',
+                                             'social_support_score',
+                                             'work_stress_level',
+                                             'academic_pressure_level',
+                                             'job_satisfaction_score',
+                                             'financial_stress_level',
+                                             'working_hours_per_week',
+                                             'anxiety_score',
+                                             'depression_s...
+                 TransformerWrapper(transformer=FixImbalancer(estimator=SMOTE(random_state=123)))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('feature_selection',
+                 TransformerWrapper(exclude=[],
+                                    transformer=SelectFromModel(estimator=LGBMClassifier(),
+                                                                max_features=19,
+                                                                threshold=-inf))),
+                ('trained_model',
+                 CatBoostClassifier(border_count=254, random_state=123, task_type='CPU', verbose=False))]), probability_threshold=None, encoded_labels=False, raw_score=True, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x17a85ed40>)
+2026-08-22 17:08:12,833:INFO:Checking exceptions
+2026-08-22 17:08:12,833:INFO:Preloading libraries
+2026-08-22 17:08:12,835:INFO:Set up data.
+2026-08-22 17:08:12,841:INFO:Set up index.
+2026-08-22 17:08:18,364:INFO:Initializing predict_model()
+2026-08-22 17:08:18,364:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x3141cdc60>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['age', 'sleep_hours',
+                                             'physical_activity_hours_per_week',
+                                             'screen_time_hours_per_day',
+                                             'social_support_score',
+                                             'work_stress_level',
+                                             'academic_pressure_level',
+                                             'job_satisfaction_score',
+                                             'financial_stress_level',
+                                             'working_hours_per_week',
+                                             'anxiety_score',
+                                             'depression_s...
+                 TransformerWrapper(transformer=FixImbalancer(estimator=SMOTE(random_state=123)))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('feature_selection',
+                 TransformerWrapper(exclude=[],
+                                    transformer=SelectFromModel(estimator=LGBMClassifier(),
+                                                                max_features=19,
+                                                                threshold=-inf))),
+                ('trained_model',
+                 CatBoostClassifier(border_count=254, random_state=123, task_type='CPU', verbose=False))]), probability_threshold=None, encoded_labels=False, raw_score=True, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x314272d40>)
+2026-08-22 17:08:18,364:INFO:Checking exceptions
+2026-08-22 17:08:18,364:INFO:Preloading libraries
+2026-08-22 17:08:18,365:INFO:Set up data.
+2026-08-22 17:08:18,369:INFO:Set up index.
+2026-08-22 17:08:23,148:INFO:Initializing predict_model()
+2026-08-22 17:08:23,149:INFO:predict_model(self=<pycaret.classification.oop.ClassificationExperiment object at 0x3141cd990>, estimator=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['age', 'sleep_hours',
+                                             'physical_activity_hours_per_week',
+                                             'screen_time_hours_per_day',
+                                             'social_support_score',
+                                             'work_stress_level',
+                                             'academic_pressure_level',
+                                             'job_satisfaction_score',
+                                             'financial_stress_level',
+                                             'working_hours_per_week',
+                                             'anxiety_score',
+                                             'depression_s...
+                 TransformerWrapper(transformer=FixImbalancer(estimator=SMOTE(random_state=123)))),
+                ('normalize', TransformerWrapper(transformer=StandardScaler())),
+                ('feature_selection',
+                 TransformerWrapper(exclude=[],
+                                    transformer=SelectFromModel(estimator=LGBMClassifier(),
+                                                                max_features=19,
+                                                                threshold=-inf))),
+                ('trained_model',
+                 CatBoostClassifier(border_count=254, random_state=123, task_type='CPU', verbose=False))]), probability_threshold=None, encoded_labels=False, raw_score=True, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x314272c20>)
+2026-08-22 17:08:23,149:INFO:Checking exceptions
+2026-08-22 17:08:23,149:INFO:Preloading libraries
+2026-08-22 17:08:23,149:INFO:Set up data.
+2026-08-22 17:08:23,153:INFO:Set up index.
+2026-08-22 23:58:01,116:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 23:58:01,116:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 23:58:01,116:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 23:58:01,116:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-08-22 23:58:01,263:INFO:Initializing load_model()
+2026-08-22 23:58:01,263:INFO:load_model(model_name=/Users/isaacleejingzhi/school/y3/s1/ml ops/assignment/mlops/app/heart_disease_pipeline, platform=None, authentication=None, verbose=True)
+2026-08-22 23:58:01,285:WARNING:/Users/isaacleejingzhi/Library/Caches/pypoetry/virtualenvs/mlops-MxzosILg-py3.10/lib/python3.10/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-08-22 23:58:01,324:WARNING:/Users/isaacleejingzhi/Library/Caches/pypoetry/virtualenvs/mlops-MxzosILg-py3.10/lib/python3.10/site-packages/pycaret/internal/pipeline.py:148: UserWarning: Version mismatch:
+current: {'deps_info': {'pip': '26.2.1', 'setuptools': '84.0.0', 'pycaret': '3.3.2', 'IPython': '8.39.0', 'ipywidgets': '8.1.9', 'tqdm': '4.70.0', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.6', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '3.4.0', 'imblearn': '0.14.2', 'category_encoders': '2.7.0', 'lightgbm': '4.7.0', 'numba': '0.67.0', 'requests': '2.34.2', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '6.9.0', 'plotly-resampler': 'Not installed', 'kaleido': '1.3.0', 'schemdraw': '0.15', 'statsmodels': '0.14.6', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '7.2.2', 'markupsafe': '3.0.3', 'pickle5': 'Not installed', 'cloudpickle': '3.1.2', 'deprecation': '2.1.0', 'xxhash': '4.0.1', 'wurlitzer': '3.1.1'}, 'python': {'version': '3.10.5', 'machine': 'arm64'}}
+pickle: {'deps_info': {'pip': '26.1.2', 'setuptools': '82.0.1', 'pycaret': '3.3.2', 'IPython': '8.39.0', 'ipywidgets': '8.1.8', 'tqdm': '4.68.4', 'numpy': '1.26.4', 'pandas': '2.1.4', 'jinja2': '3.1.6', 'scipy': '1.11.4', 'joblib': '1.3.2', 'sklearn': '1.4.2', 'pyod': '3.4.0', 'imblearn': '0.14.2', 'category_encoders': '2.7.0', 'lightgbm': '4.6.0', 'numba': '0.62.1', 'requests': '2.34.2', 'matplotlib': '3.7.5', 'scikitplot': '0.3.7', 'yellowbrick': '1.5', 'plotly': '6.8.0', 'plotly-resampler': 'Not installed', 'kaleido': '1.3.0', 'schemdraw': '0.15', 'statsmodels': '0.14.6', 'sktime': '0.26.0', 'tbats': '1.1.3', 'pmdarima': '2.0.4', 'psutil': '7.2.2', 'markupsafe': '3.0.3', 'pickle5': 'Not installed', 'cloudpickle': '3.1.2', 'deprecation': '2.1.0', 'xxhash': '3.8.1', 'wurlitzer': 'Not installed'}, 'python': {'version': '3.10.20', 'machine': 'AMD64'}}
+  warnings.warn(
+
